@@ -1,0 +1,53 @@
+/* Settings Page */
+.settings-section {
+    margin-bottom: 16px;
+}
+
+.settings-title {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.setting-row:last-child {
+    border-bottom: none;
+}
+
+.setting-info h4 {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+.setting-info p {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.import-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: rgba(16, 185, 129, 0.08);
+    border-radius: 8px;
+    font-size: var(--font-size-xs);
+    color: var(--accent-emerald);
+    margin: 8px 0;
+}
+
+.about-text {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
